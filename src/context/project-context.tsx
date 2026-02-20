@@ -45,7 +45,17 @@ interface ProjectContextType {
   isShipped: boolean;
 }
 
-// ... STEPS ...
+const STEPS: { id: StepId; title: string }[] = [
+  { id: "01-problem", title: "Problem Statement" },
+  { id: "02-market", title: "Market Research" },
+  { id: "03-architecture", title: "Architecture" },
+  { id: "04-hld", title: "High Level Design" },
+  { id: "05-lld", title: "Low Level Design" },
+  { id: "06-build", title: "Build" },
+  { id: "07-test", title: "Test Checklist" },
+  { id: "08-ship", title: "Ship" },
+  { id: "proof", title: "Proof of Submission" },
+];
 
 const ProjectContext = createContext<ProjectContextType | undefined>(undefined);
 
